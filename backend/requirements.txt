@@ -1,0 +1,16 @@
+# Production dependencies for Full-Stack Todo Backend
+# Generated from pyproject.toml for Docker compatibility
+# Use `uv pip compile pyproject.toml -o requirements.txt` to regenerate
+
+alembic>=1.17.2
+asyncpg>=0.31.0
+cryptography>=46.0.3
+email-validator>=2.3.0
+fastapi>=0.127.1
+httpx>=0.28.1
+pydantic-settings>=2.12.0
+pyjwt>=2.10.1
+python-dotenv>=1.2.1
+slowapi>=0.1.9
+sqlmodel>=0.0.30
+uvicorn[standard]>=0.40.0
